@@ -1,0 +1,215 @@
+body{
+    height: 100vh;
+    background-color: #6B715A;
+    color: white;
+}
+
+.title{
+    font-family: "Marvel", serif;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 4rem;
+    margin-left: 5%;
+    /* background-image: url("./images/background.jpg");
+    color: transparent;
+    -webkit-background-clip: text; 
+    background-clip: text; */
+}
+
+.parent{
+    display: flex;
+    justify-content: center;
+}
+
+.task-container{
+    width: 55%;
+    height: 75vh;
+    /* border: 1px solid black; */
+    border-radius: 10px;
+    display: flex;
+
+    /* display: flex;
+    justify-content: center; */
+    /* align-items: center; */
+    
+
+}
+/* .task-background{
+   
+    position: relative;
+}
+
+.quote-section{
+    background-image: url("./images/background.jpg");
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    right: 0;
+} */
+
+.task-left{
+    width: 80%;
+    height: 100%;
+    background-color: #D2D2BC;
+    border-radius: 10px 0px 0px 10px;
+}
+.task-right{
+    background-image: url("./images/background.jpg");
+    border-radius: 0px 10px 10px 0px;
+    background-size: cover;
+    width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.task-right h1{
+    color:#6B715A;
+    font-family: "MuseoModerno", serif;
+    /* font-family: "Gochi Hand", serif; */
+    /* font-family: "Markazi Text", serif; */
+    font-weight: 300;
+    /* text-transform: uppercase; */
+    font-size: 2rem;
+    padding: 5%;
+    backdrop-filter: blur(5px);
+    
+}
+/* .task-background img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+   
+    
+} */
+
+/* .solid-background{
+    width: 400px;
+    height: 100%;
+    background-color: #D2D2BC;
+    border-radius: 10px;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+} */
+/* .task{
+    width: 400px;
+    height: 75px;
+    background-color: #D2D2BC;
+    border-radius: 50px;
+    position: absolute;
+    top: 0;
+    left: 0;
+} */
+
+.input-container{
+    height: 55px;
+    
+    /* max-width: 400px; */
+    width: 200px;
+    /* width: auto;
+    display: inline-flex; */
+    border-radius: 0px 50px 50px 0px;
+    margin-top: 20px;
+    position: relative;
+    border: none;
+    
+}
+
+.add-task{
+    height: 100%;
+    width: 100%;
+    background-color:#6B715A;
+    border-radius: 0px 50px 50px 0px;
+    padding: 0;
+    color: white;
+    border: none;
+    
+    font-size: 1.5rem;
+
+    
+
+
+    
+}
+
+.add-icon{
+    position: absolute;
+    top: 0;
+    right: 0;
+    cursor: pointer;
+
+    
+}
+
+.add-task::placeholder{
+    color: white;
+    font-family: "Poppins", serif;
+    font-size: 1.6rem;
+    padding-left:8px;
+
+}
+.add-task:focus{
+    outline: none;
+    border: none;
+}
+
+.task{
+    height: 50px;
+    min-width: 200px;
+    width: auto;
+    display: inline-flex;
+    background-color:#000000;
+    border-radius: 50px;
+    color: white;
+    border: none;
+    margin: 5%;
+    display: flex;
+    align-items: center;
+    /* justify-content: space-around; */
+    font-family: "Poppins", serif;
+    font-size: 1rem;
+    position: relative;
+    
+    
+}
+
+/* .task::after {
+    content: "\f058"; 
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900; 
+    font-size: 50px;
+    color: #ff7e47;
+    position: absolute;
+    top: 0;
+    right: 0;
+    cursor: pointer;
+
+
+} */
+
+.check-icon{
+    position: absolute;
+    top: 0;
+    right: 0;
+    cursor: pointer;
+    color:#ff7e47;
+
+}
+
+.task-checked{
+    color: #C9C3C3;
+    text-decoration: line-through;
+    background-color:#555 ;
+}
+
+.icon-checked{
+
+    color:#ff7e47;
+
+}
